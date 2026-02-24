@@ -66,11 +66,6 @@ const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`✅ Server BERJALAN di port ${PORT}`);
-  console.log(`🔗 Base URL: http://localhost:${PORT}`);
-  console.log(`📍 Health: http://localhost:${PORT}/health`);
-  console.log(`🔐 Auth: http://localhost:${PORT}/api/auth`);
-  console.log(`📊 Attendance: http://localhost:${PORT}/api/attendance`);
-  console.log(`📝 Leave: http://localhost:${PORT}/api/leave`);
-  console.log(`🕒 Shifts: http://localhost:${PORT}/api/shifts`);
-  console.log(`📁 Uploads: http://localhost:${PORT}/uploads/leave`);
+  
 });
+
